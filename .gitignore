@@ -1,0 +1,10 @@
+data/cache/
+reports/*
+!reports/.gitkeep
+__pycache__/
+.venv/
+*.pyc
+.env
+dist/
+build/
+*.egg-info/
